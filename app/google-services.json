@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830769819563",
+    "project_id": "drivingtestapp-d5901",
+    "storage_bucket": "drivingtestapp-d5901.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830769819563:android:c8c19dd287807b526aacee",
+        "android_client_info": {
+          "package_name": "com.example.drivingtestapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeBL_Yno5k7jqz7ye73nWesNMFqrYwlIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
